@@ -1,0 +1,31 @@
+def add(a,b):
+    return a + b
+
+def subtract(a,b):
+    return a - b
+
+def multiply(a,b):
+    return a * b
+
+def divide(a,b):
+    return a/b
+
+try:
+   input = int(input("Enter your 1st number "))
+   input1 = int(input("Enter Your 2nd Number"))
+   Operation = str(input("Type in your operation (+)(-)(*)(/)"))
+
+   if Operation == '+' :
+       print("The answer is : ",add(input,input1))
+   elif Operation == '-':
+       print("The answer is :", subtract(input,input1))
+   elif Operation == '*':
+       print("The answer is :", multiply(input,input1))
+   elif Operation == '/':
+       print("The answer is :", divide(input,input1))
+   else:print("Not correct input")
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+except ValueError:
+    print("Only Numbers")
